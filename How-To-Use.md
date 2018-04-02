@@ -20,7 +20,7 @@ broken up into windows for the graphical user interface(GUI). This comunicates w
 dataframe that houses the image data necessary to carry out image maniputlations to detect dust in the image.
 To start we will go over the front end of the software which was devloped using tkinter.
 
-###Browse Window:
+### Browse Window:
 The browse window is the initial window that the user will see upon starting the program. This 
 window has two buttons on it and an entry bar. The "Browse..." button will open up a directy browser for
 the user to select a single image set or any number of image sets (we recomend for fastest results to run
@@ -30,7 +30,7 @@ to move on to the Analyzer window and send the file path data to the next sectio
 can also be used to manually enter in file paths but after the desired path is enterd the user will still
 need to press "Select" to move forward. Next is the Analyze window
 
-###Analyze Window:
+### Analyze Window:
 Once the user has selected a number of image sets and pressed "Select" in the Browse window they
 are directed to the Analyze window. This window is the main section of the software that will be 
 interacted with the most during processing the image sets. On this window the user will see at the top of 
